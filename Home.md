@@ -14,6 +14,10 @@ Todo: description here
 1. Add to crontab for example using: * * * * *  /your/path/to/raspiEnergyLogger/efergyparser/runEfergyParser.sh
 
 # 4. Home Assistant
-Todo: home assistant description here
+Add following configuration Home Assistant sensors.yaml:
+
+![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/homeAssistantConfiguration.PNG)
+
+Home Assistant history looks something like this:
 
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/homeAssistanElectricityUsage.PNG)
