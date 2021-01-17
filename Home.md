@@ -1,5 +1,5 @@
 # 1. Overview and requirements
-raspiEnergyLogger provides functionality to parse electricity usage from Efergy home energy monitor. Efergy monitor consists of transmitter and display -unit and int this project we parse electricity usage from transmitter (Efergy Elite classic). MQTT broker is required and in this example there is RabbitMQ running at 192.168.0.2:1883
+raspiEnergyLogger provides functionality to parse electricity usage from Efergy home energy monitor. Efergy -system consists of transmitter and display -unit and int this project we parse electricity usage from Efergy Elite classic -transmitter. MQTT broker is required and in this example there is RabbitMQ running at 192.168.0.2:1883
 
 Efergy display unit looks like this:
 
