@@ -9,6 +9,10 @@ efergyLogger captures Efergy transmitter signal using rtl_fm and decodes capture
 1. Compile using: gcc -O3 -o EfergyRPI_log EfergyRPI_log.c  -lm 
 1. Run using: ./runEfergy.sh  > efergyLog.txt
 
+efergyLog.txt looks like this:
+
+![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyLogTxt.PNG)
+
 # 3. efergyParser
 efergyParser parses electricity consumption from efergyParser/efergyLog.txt and publishes values using MQTT topic "home/technical/power". Home Assistant subscribes to this topic and shows electricity consumption.
 
