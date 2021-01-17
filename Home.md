@@ -1,5 +1,5 @@
 # 1. Overview and requirements
-raspiEnergyLogger provides functionality to read electricity consumption using Efergy Home Energy System. Efergy Home Energy System consists of head unit and transmitter which reads electricity consumption and transmits data using 433MHz band. Headunit decodes received data and decodes and shows electricity usage (Efergy Elite Classic):
+raspiEnergyLogger provides functionality to read electricity consumption using Efergy Home Energy System. Efergy Home Energy System consists of headunit and transmitter which reads electricity consumption and transmits data using 433MHz band. Headunit decodes received data and decodes and shows electricity usage (Efergy Elite Classic):
 
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
 
