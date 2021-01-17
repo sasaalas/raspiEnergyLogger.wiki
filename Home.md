@@ -3,10 +3,6 @@ Todo: description here
 
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
 
-Todo: home assistant description here
-
-![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/homeAssistanElectricityUsage.PNG)
-
 # 2. efergyLogger
 1. Compile using: gcc -O3 -o EfergyRPI_log EfergyRPI_log.c  -lm 
 1. Run using: ./runEfergy.sh  > efergyLog.txt
@@ -16,3 +12,8 @@ Todo: home assistant description here
 1. Modify runEfergyParser.sh to contain correct absolute paths to efergyParser and efergyLogger
 1. Test that parser runs correctly using: ./runEfergyParser.sh
 1. Add to crontab for example using: * * * * *  /your/path/to/raspiEnergyLogger/efergyparser/runEfergyParser.sh
+
+# 4. Home Assistant
+Todo: home assistant description here
+
+![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/homeAssistanElectricityUsage.PNG)
