@@ -10,7 +10,9 @@ efergyLogger captures Efergy transmitter signal using rtl_fm and decodes capture
 1. Run using: ./runEfergy.sh  > efergyLog.txt
 
 # 3. efergyParser
-efergyParser parses electricity consumption from efergyParser/efergyLog.txt and publishes values using MQTT topic "home/technical/power". In this project we have RabbitMQ with MQTT -plugin running at 192.168.0.2:1883
+efergyParser parses electricity consumption from efergyParser/efergyLog.txt and publishes values using MQTT topic "home/technical/power". Home Assistant UI subscribes to this topic and shows electricity consumption.
+
+![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/Infrastructure.png)
 
 1. Install dependencies: pip3 install paho-mqtt
 1. Modify runEfergyParser.sh to contain correct absolute paths to efergyParser and efergyLogger
