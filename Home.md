@@ -1,4 +1,4 @@
-# 1. Overview and requirements
+# 1. Overview
 raspiEnergyLogger provides functionality to read electricity consumption using Efergy Home Energy System. Efergy Home Energy System consists of headunit and transmitter which reads electricity consumption and transmits data using 433MHz band. Headunit decodes data and shows electricity usage (Efergy Elite Classic):
 
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
