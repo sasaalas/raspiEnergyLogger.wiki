@@ -1,18 +1,16 @@
 # 1. Overview and requirements
-raspiEnergyLogger provides functionality to capture and decode electricity usage from Efergy home energy -system. Efergy -system consists of transmitter and display -unit and in this project we capture electricity usage using Efergy Elite classic. MQTT broker is required and in this example there is RabbitMQ running at 192.168.0.2:1883
-
-Efergy display unit looks like this:
+raspiEnergyLogger provides functionality to read electricity consumption using Efergy Home Energy System. Efergy Home Energy System consists of head unit and transmitter which reads electricity consumption and transmits data using 433MHz band. Headunit decodes received data and decodes and shows electricity usage (Efergy Elite Classic):
 
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
 
 # 2. efergyLogger
-efergyLogger captures and decodes electricity consumption from Efergy transmitter using rtl_fm and EfergyRPI_log. Decoded values are stored into efergyParser/efergyLog.txt
+efergyLogger captures Efergy transmitter signal using rtl_fm and decodes captured data using EfergyRPI_log. Decoded values are stored into efergyParser/efergyLog.txt
 
 1. Compile using: gcc -O3 -o EfergyRPI_log EfergyRPI_log.c  -lm 
 1. Run using: ./runEfergy.sh  > efergyLog.txt
 
 # 3. efergyParser
-efergyParser parses electricity consumption from efergyParser/efergyLog.txt and publishes values using MQTT topic "home/technical/power" 
+efergyParser parses electricity consumption from efergyParser/efergyLog.txt and publishes values using MQTT topic "home/technical/power". In this project we have RabbitMQ with MQTT -plugin running at 192.168.0.2:1883
 
 1. Install dependencies: pip3 install paho-mqtt
 1. Modify runEfergyParser.sh to contain correct absolute paths to efergyParser and efergyLogger
