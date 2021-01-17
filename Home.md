@@ -1,5 +1,5 @@
-# 1. Overview 
-Todo: description here
+# 1. Overview and requirements
+raspiEnergyLogger provides functionality to parse electricity usage from Efergy transmitter (insert model here). MQTT broker is required and in this example there is RabbitMQ running at 192.168.0.2:1883
 
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
 
