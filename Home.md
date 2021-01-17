@@ -4,7 +4,9 @@ raspiEnergyLogger provides functionality to read electricity consumption using E
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
 
 # 2. efergyLogger
-efergyLogger captures Efergy transmitter signal using rtl_fm and decodes captured data using EfergyRPI_log. Decoded values are stored into efergyParser/efergyLog.txt
+efergyLogger captures Efergy transmitter signal using USB DVB-T -receiver and rtl_fm. Captured data is decoded using EfergyRPI_log and decoded values are stored into efergyParser/efergyLog.txt
+
+![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyTransmitter.png)
 
 1. Compile using: gcc -O3 -o EfergyRPI_log EfergyRPI_log.c  -lm 
 1. Run using: ./runEfergy.sh  > efergyLog.txt
