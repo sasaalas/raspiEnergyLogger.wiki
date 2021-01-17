@@ -6,7 +6,7 @@ Efergy display unit looks like this:
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
 
 # 2. efergyLogger
-efergyLogger captures electricity consumption from Efergy transmitter using rtl_fm and EfergyRPI_log and stores results into efergyParser/efergyLog.txt
+efergyLogger captures and decodes electricity consumption from Efergy transmitter using rtl_fm and EfergyRPI_log. Decoded values are stored into efergyParser/efergyLog.txt
 
 1. Compile using: gcc -O3 -o EfergyRPI_log EfergyRPI_log.c  -lm 
 1. Run using: ./runEfergy.sh  > efergyLog.txt
