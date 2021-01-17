@@ -18,7 +18,7 @@ efergyParser parses electricity consumption from efergyParser/efergyLog.txt and 
 1. Add to crontab for example using: * * * * *  /your/path/to/raspiEnergyLogger/efergyparser/runEfergyParser.sh
 
 # 4. Home Assistant
-Add following configuration Home Assistant sensors.yaml:
+Make sure that MQTT broker is configured correctly. Add following configuration into sensors.yaml to read published data:
 
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/homeAssistantConfiguration.PNG)
 
