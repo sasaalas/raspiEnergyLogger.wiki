@@ -1,12 +1,12 @@
 # 1. Overview
 raspiEnergyLogger provides functionality to read electricity consumption using Efergy Home Energy System. Efergy Home Energy System consists of headunit and transmitter which reads electricity consumption and transmits data using 433MHz band. Headunit decodes data and shows electricity usage (Efergy Elite Classic):
-
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyHW1.JPG)
+
+Efergy Elite Classic transmitter:
+![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyTransmitter.png)
 
 # 2. efergyLogger
 efergyLogger captures Efergy transmitter signal using USB DVB-T -receiver and rtl_fm. Captured data is decoded using EfergyRPI_log and decoded values are stored into efergyParser/efergyLog.txt
-
-![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/efergyTransmitter.png)
 
 1. Compile using: gcc -O3 -o EfergyRPI_log EfergyRPI_log.c  -lm 
 1. Run using: ./runEfergy.sh  > efergyLog.txt
