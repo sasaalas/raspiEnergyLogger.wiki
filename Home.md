@@ -8,6 +8,7 @@ Efergy Elite Classic transmitter:
 # 2. efergyLogger
 efergyLogger captures Efergy transmitter signal using USB DVB-T -receiver (RTL2838UHIDIR) and rtl_fm:
 ![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/raspiDAB_FM.png)
+![](https://github.com/sasaalas/raspiEnergyLogger/blob/master/design/raspiDAB_FM2.png)
 
 Captured data is decoded using EfergyRPI_log and decoded values are stored into efergyParser/efergyLog.txt
 
